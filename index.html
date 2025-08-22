@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salão de Beleza Premium</title>
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Estilos principais -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+<header>
+  <nav id="navbar" role="navigation" aria-label="Menu principal">
+    <a href="#home" id="nav_logo" aria-label="Logo do Salão de Beleza">
+      <!-- Tesoura SVG fina e elegante -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="6" cy="6" r="3"></circle>
+        <circle cx="6" cy="18" r="3"></circle>
+        <line x1="20" y1="4" x2="8" y2="16"></line>
+        <line x1="8" y1="8" x2="20" y2="20"></line>
+      </svg>
+      Salão de Beleza
+    </a>
+
+    <ul id="nav_list">
+  <li class="nav-item"><a href="#home">Sobre o salão</a></li>
+  <li class="nav-item"><a href="#menu">Serviços</a></li>
+  <li class="nav-item"><a href="#producoes">Produções</a></li>
+  <li class="nav-item"><a href="#team">Equipe</a></li>
+  <li class="nav-item"><a href="#address">Endereço</a></li>
+</ul>
+
+    <a
+      href="https://wa.me/5599999999999"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Entrar em contato pelo WhatsApp"
+      id="whatsapp_button"
+    >
+      <i class="fa-brands fa-whatsapp" style="font-size: 1.25rem;"></i> WhatsApp
+    </a>
+  </nav>
+</header>
+  <!-- MAIN -->
+  <main id="content">
+
+    <!------ SOBRE------->
+<section id="about" aria-label="Sobre o salão" class="premium-section">
+  <div class="about-container">
+
+    <!-- TEXTO À ESQUERDA -->
+    <div class="about-text-buttons">
+      <h2 class="section-title">Sobre Nós</h2>
+      <p class="section-subtitle">
+        No <strong>Salão de Beleza Premium</strong>, cada atendimento é pensado para transformar cuidado em experiência de luxo. Nossas profissionais são especialistas apaixonadas, atualizadas nas tendências internacionais, garantindo que sua beleza natural seja valorizada com sofisticação e excelência.<br><br>
+        Aqui, cada cliente recebe atenção personalizada, em um ambiente moderno e acolhedor, combinando conforto e elegância. Oferecemos serviços de cabelo, maquiagem, tratamentos capilares, estética e muito mais, sempre com produtos de alta qualidade e técnicas inovadoras.<br><br>
+        Venha viver um momento de cuidado, autoestima e bem-estar. Saia do salão confiante, radiante e pronta para brilhar em todos os momentos.
+      </p>
+
+      <!-- BOTÕES LADO A LADO -->
+      <div class="buttons-group">
+        <a href="https://wa.me/5599999999999" target="_blank" class="btn btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="agendar.html" class="btn btn-service">
+          <i class="fa-solid fa-calendar-check"></i> Agendar Serviço
+          
+        </a>
+      </div>
+    </div>
+
+    <!-- VÍDEO À DIREITA -->
+    <div class="about-video">
+      <video autoplay muted playsinline loop aria-label="Vídeo do salão">
+        <source src="video salão.mp4" type="video/mp4" />
+        Seu navegador não suporta vídeo.
+      </video>
+    </div>
+
+  </div>
+</section>
+    <!-- SERVIÇOS -->
+<section id="menu" aria-label="Serviços oferecidos" class="premium-section">
+  <div class="services-container">
+    <div class="services-text">
+      <h2 class="section-title">Serviços e Produtos</h2>
+      <h3 class="section-subtitle">Tudo para realçar sua beleza</h3>
+    </div>
+
+    <div class="dishes-grid" aria-live="polite" aria-label="Galeria de serviços">
+      <!-- Serviços -->
+      <article class="dish">
+        <img src="corte feminino.jpg" alt="Corte Feminino" />
+        <h3 class="dish-title"><i class="fa-solid fa-scissors"></i> Corte Feminino</h3>
+        <p class="dish-description">Cortes modernos e personalizados para realçar seu estilo.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="coloração.jpg" alt="Coloração" />
+        <h3 class="dish-title"><i class="fa-solid fa-paintbrush"></i> Coloração</h3>
+        <p class="dish-description">Coloração segura e com brilho intenso para todos os tipos de cabelo.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="spa capilar.jpg" alt="Spa Capilar" />
+        <h3 class="dish-title"><i class="fa-solid fa-hand-holding-droplet"></i> Spa Capilar</h3>
+        <p class="dish-description">Hidratação profunda e revitalização do couro cabeludo.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="penteados.jpg" alt="Penteados" />
+        <h3 class="dish-title"><i class="fa-solid fa-person-rays"></i> Penteados</h3>
+        <p class="dish-description">Penteados para casamentos, formaturas e eventos especiais.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="progressiva.jpg" alt="Progressiva" />
+        <h3 class="dish-title"><i class="fa-solid fa-flask"></i> Progressiva</h3>
+        <p class="dish-description">Alise e reduza o volume dos cabelos com segurança e maciez.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="escova.jpg" alt="Escova" />
+        <h3 class="dish-title"><i class="fa-solid fa-wand-magic-sparkles"></i> Escova</h3>
+        <p class="dish-description">Escova modelada para todas as ocasiões. Seu cabelo merece o melhor.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="maquiagem.jpg" alt="Maquiagem" />
+        <h3 class="dish-title"><i class="fa-solid fa-face-smile-beam"></i> Maquiagem</h3>
+        <p class="dish-description">Maquiagem profissional para eventos e dia a dia.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="sobrancelha.jpg" alt="Design de Sobrancelhas" />
+        <h3 class="dish-title"><i class="fa-solid fa-eye"></i> Design de Sobrancelhas</h3>
+        <p class="dish-description">Sobrancelhas alinhadas para realçar o seu olhar.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+
+      <article class="dish">
+        <img src="hidratação.jpg" alt="Hidratação Profunda" />
+        <h3 class="dish-title"><i class="fa-solid fa-tint"></i> Hidratação Profunda</h3>
+        <p class="dish-description">Transforme seus fios com brilho, saúde e força.</p>
+        <a href="agendar.html" class="btn-service"><i class="fa-solid fa-calendar-check"></i> Agendar Serviço</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- EQUIPE -->
+   <section id="team" aria-label="Equipe de profissionais" class="premium-section">
+  <h2 class="section-title">Nossa Equipe</h2>
+  <div class="team-container">
+
+    <div class="team-member">
+      <img src="aline.jpg" alt="Aline - Cabeleireira Senior" />
+      <h3>Aline</h3>
+      <p>Cabeleireira Senior</p>
+    </div>
+
+    <div class="team-member">
+      <img src="bruna.jpg" alt="Bruna - Especialista em Maquiagem" />
+      <h3>Bruna</h3>
+      <p>Especialista em Maquiagem</p>
+    </div>
+
+    <div class="team-member">
+      <img src="camila.jpg" alt="Camila - Manicure & Pedicure" />
+      <h3>Camila</h3>
+      <p>Manicure & Pedicure</p>
+    </div>
+
+    <div class="team-member">
+      <img src="daniela.jpg" alt="Daniela - Esteticista Facial" />
+      <h3>Daniela</h3>
+      <p>Esteticista Facial</p>
+    </div>
+
+    <div class="team-member">
+      <img src="fernanda.jpg" alt="Fernanda - Cabeleireira Junior" />
+      <h3>Fernanda</h3>
+      <p>Cabeleireira Junior</p>
+    </div>
+
+    <div class="team-member">
+      <img src="gabriela.jpg" alt="Gabriela - Maquiadora" />
+      <h3>Gabriela</h3>
+      <p>Maquiadora</p>
+    </div>
+
+    <div class="team-member">
+      <img src="helena.jpg" alt="Helena - Esteticista Corporal" />
+      <h3>Helena</h3>
+      <p>Esteticista Corporal</p>
+    </div>
+
+    <div class="team-member">
+      <img src="isabela.jpg" alt="Isabela - Designer de Sobrancelhas" />
+      <h3>Isabela</h3>
+      <p>Designer de Sobrancelhas</p>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- PRODUÇÕES -->
+<section id="producoes" aria-label="Produções premium" class="premium-section">
+  <h2 class="section-title">Produções Premium</h2>
+  <p class="section-subtitle">Penteados e maquiagens para eventos e ocasiões especiais</p>
+
+  <div class="producoes-grid" aria-live="polite" aria-label="Galeria de Produções">
+    
+    <article class="producao-item">
+      <img src="producao1.jpg" alt="Produção Luxo 1" />
+      <h3>Maquiagem Glamour</h3>
+      <p>Maquiagem sofisticada para festas e eventos de gala.</p>
+      <a href="agendar.html" class="btn btn-service">
+        <i class="fa-solid fa-calendar-check"></i> Agendar Serviço
+      </a>
+    </article>
+
+    <article class="producao-item">
+      <img src="producao2.jpg" alt="Produção Luxo 2" />
+      <h3>Penteado Elegante</h3>
+      <p>Penteados personalizados para noivas e formandas.</p>
+      <a href="agendar.html" class="btn btn-service">
+        <i class="fa-solid fa-calendar-check"></i> Agendar Serviço
+      </a>
+    </article>
+
+    <article class="producao-item">
+      <img src="producao3.jpg" alt="Produção Luxo 3" />
+      <h3>Produção Completa VIP</h3>
+      <p>Serviço completo de beleza, cabelo e maquiagem, atendimento exclusivo.</p>
+      <a href="agendar.html" class="btn btn-service">
+        <i class="fa-solid fa-calendar-check"></i> Agendar Serviço
+      </a>
+    </article>
+
+  </div>
+</section>
+
+
+   <!-- ENDEREÇO -->
+<section id="address" aria-label="Localização do salão" class="premium-section">
+  <h2 class="section-title">Nosso Endereço</h2>
+  <div class="address-container">
+    
+    <!-- MAPA À ESQUERDA -->
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.469045951365!2d-49.24109518444465!3d-16.69143448876882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935ef3b37b9c0b47%3A0x5baf6e7f6de5e1df!2sAv.%20Sucuri%2C%20St.%20Jao%2C%20Goi%C3%A2nia%20-%20GO%2C%2074674-260!5e0!3m2!1spt-BR!2sbr!4v1690152696352!5m2!1spt-BR!2sbr"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        title="Mapa do Google mostrando o endereço do salão"
+      ></iframe>
+    </div>
+
+    <!-- IMAGEM/INFO À DIREITA -->
+    <div class="address-info-container">
+      <img src="localizacao.jpg" alt="Foto do salão" class="location-image" />
+    </div>
+
+  </div>
+</section>
+
+
+
+ <!-- FOOTER -->
+<footer class="premium-footer">
+  <div class="footer-container">
+
+    <!-- INFORMAÇÕES DO SALÃO -->
+    <div class="footer-left">
+      <h3>Salão de Beleza Premium</h3>
+      <p><i class="fa-solid fa-map-marker-alt"></i> Av. Sucuri, 138, Lote 1, Loja 3 Galeria Trezelle - St. Jao, Goiânia - GO, 74674-010 Goiânia - GO</p>
+      <p><i class="fa-solid fa-phone"></i> (62) 99999-9999 | <i class="fa-solid fa-envelope"></i> contato@beleza-premium.com</p>
+    </div>
+
+    <!-- REDES SOCIAIS -->
+    <div class="footer-right">
+      <h4>Siga-nos</h4>
+      <div class="social-icons">
+        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/studioloannyy/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    &copy; 2025 Salão de Beleza Premium. Todos os direitos reservados.
+  </div>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</footer>
+
